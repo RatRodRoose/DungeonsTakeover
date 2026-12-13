@@ -1,0 +1,52 @@
+{
+  "feature": "dungeonstakeover:swamp_ruins_6",
+  "placement": [
+    {
+      "type": "dungeonstakeover:in_bb_square",
+      "x": 8,
+      "z": 17
+    },
+    {
+      "type": "minecraft:surface_water_depth_filter",
+      "max_water_depth": 0
+    },
+    {
+      "type": "dungeonstakeover:surface_area_check",
+      "box": [
+        1,
+        0,
+        1,
+        7,
+        12,
+        16
+      ],
+      "state": {
+        "type": "dungeonstakeover:simple_supplier_provider",
+        "states": [
+          {
+            "Name": "dungeonstakeover:soggy_grass_block",
+            "Properties": {
+              "no_saplings": "false",
+              "snowy": "false"
+            }
+          },
+          {
+            "Name": "dungeonstakeover:soggy_dirt"
+          }
+        ]
+      }
+    },
+    {
+      "type": "dungeonstakeover:pick_lowest_height",
+      "box": [
+        1,
+        0,
+        1,
+        7,
+        12,
+        16
+      ],
+      "max_y_difference": 5
+    }
+  ]
+}

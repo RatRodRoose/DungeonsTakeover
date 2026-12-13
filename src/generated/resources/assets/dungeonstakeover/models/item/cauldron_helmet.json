@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "dungeonstakeover:item/cauldron_helmet_item"
+  }
+}

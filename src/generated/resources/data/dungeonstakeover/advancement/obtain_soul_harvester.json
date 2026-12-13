@@ -1,0 +1,33 @@
+{
+  "parent": "dungeonstakeover:weapons_and_artifacts",
+  "criteria": {
+    "obtain_soul_harvester": {
+      "conditions": {
+        "items": [
+          {
+            "items": "dungeonstakeover:soul_harvester"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.dungeonstakeover.obtain_soul_harvester.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "dungeonstakeover:soul_harvester"
+    },
+    "title": {
+      "translate": "advancements.dungeonstakeover.obtain_soul_harvester.title"
+    }
+  },
+  "requirements": [
+    [
+      "obtain_soul_harvester"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

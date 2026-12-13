@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "joined_world": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "dungeonstakeover:textures/block/soggy_dirt.png",
+    "description": {
+      "translate": "advancements.dungeonstakeover.arch_illagers_reign.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "dungeonstakeover:boss_summoner"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.dungeonstakeover.arch_illagers_reign.title"
+    }
+  },
+  "requirements": [
+    [
+      "joined_world"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

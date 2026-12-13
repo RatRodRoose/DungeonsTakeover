@@ -1,0 +1,38 @@
+{
+  "parent": "dungeonstakeover:arch_illagers_reign",
+  "criteria": {
+    "kill_corrupted_cauldron": {
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "dungeonstakeover:corrupted_cauldron"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.dungeonstakeover.kill_corrupted_cauldron.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "dungeonstakeover:cauldron_helmet"
+    },
+    "title": {
+      "translate": "advancements.dungeonstakeover.kill_corrupted_cauldron.title"
+    }
+  },
+  "requirements": [
+    [
+      "kill_corrupted_cauldron"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,18 @@
+{
+  "type": "dungeonstakeover:flat_jigsaw",
+  "biomes": ["dungeonstakeover:soggy_swamp"],
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin",
+  "spawn_overrides": {},
+  "start_pool": "dungeonstakeover:cauldron_camp",
+  "size": 5,
+  "start_height": {
+    "absolute": 0
+  },
+  "project_start_to_heightmap": "WORLD_SURFACE",
+  "max_distance_from_center": 116,
+  "use_expansion_hack": false,
+  "biome": "dungeonstakeover:soggy_swamp",
+  "biome_margin": 24,
+  "search_radius": 4
+}

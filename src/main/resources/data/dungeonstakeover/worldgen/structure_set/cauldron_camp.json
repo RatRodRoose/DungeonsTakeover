@@ -1,0 +1,16 @@
+{
+  "structures": [
+    {
+      "structure": "dungeonstakeover:cauldron_camp",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "dungeonstakeover:min_distance_spread",
+    "spacing": 29,
+    "separation": 18,
+    "salt": 2356789,
+    "spread_type": "linear",
+    "min_distance": 500
+  }
+}

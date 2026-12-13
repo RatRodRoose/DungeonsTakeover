@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "dungeonstakeover:block/soggy_dirt",
+    "side": "dungeonstakeover:block/soggy_grass_block_side",
+    "top": "dungeonstakeover:block/soggy_grass_block_top"
+  }
+}

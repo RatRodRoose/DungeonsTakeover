@@ -1,0 +1,15 @@
+{
+  "name": "dungeonstakeover:soggy_swamp/ruins/sunken_platform/bridges",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "dungeonstakeover:soggy_swamp/ruins/sunken_platform/platform_bridge",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

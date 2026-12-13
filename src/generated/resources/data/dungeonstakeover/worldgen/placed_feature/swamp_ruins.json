@@ -1,0 +1,9 @@
+{
+  "feature": "dungeonstakeover:swamp_ruins",
+  "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 3
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "structures": [
+    {
+      "structure": "dungeonstakeover:sunken_platform",
+      "weight": 1
+    },
+    {
+      "structure": "dungeonstakeover:witch_camp",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 81726354,
+    "spacing": 10,
+    "separation": 5,
+    "spread_type": "linear",
+    "exclusion_zone": {
+      "other_set": "dungeonstakeover:cauldron_camp",
+      "chunk_count": 7
+    }
+  }
+}

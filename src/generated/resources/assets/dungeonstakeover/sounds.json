@@ -1,0 +1,155 @@
+{
+  "arch_illager_appear_laugh": {
+    "sounds": [
+      "dungeonstakeover:entity/arch_illager/boss_summon/appear_laugh"
+    ],
+    "subtitle": "subtitles.entity.arch_illager.appear_laugh"
+  },
+  "arch_illager_load_spell": {
+    "sounds": [
+      "dungeonstakeover:entity/arch_illager/boss_summon/load_spell"
+    ],
+    "subtitle": "subtitles.entity.arch_illager.load_spell"
+  },
+  "arch_illager_mirror_in": {
+    "sounds": [
+      "dungeonstakeover:entity/arch_illager/boss_summon/mirror_in"
+    ],
+    "subtitle": "subtitles.entity.arch_illager.mirror_in"
+  },
+  "arch_illager_mirror_out": {
+    "sounds": [
+      "dungeonstakeover:entity/arch_illager/boss_summon/mirror_out"
+    ],
+    "subtitle": "subtitles.entity.arch_illager.mirror_out"
+  },
+  "arch_illager_spell_cast": {
+    "sounds": [
+      "dungeonstakeover:entity/arch_illager/boss_summon/spell_cast"
+    ],
+    "subtitle": "subtitles.entity.arch_illager.spell_cast"
+  },
+  "arch_illager_taunt": {
+    "sounds": [
+      "dungeonstakeover:entity/arch_illager/boss_summon/taunt_1",
+      "dungeonstakeover:entity/arch_illager/boss_summon/taunt_2"
+    ],
+    "subtitle": "subtitles.entity.arch_illager.taunt"
+  },
+  "conjured_shoot": {
+    "sounds": [
+      "dungeonstakeover:entity/conjured_slime/acid_shoot_1",
+      "dungeonstakeover:entity/conjured_slime/acid_shoot_2"
+    ],
+    "subtitle": "subtitles.entity.conjured_slime.shoot"
+  },
+  "corrupted_cauldron_attack": {
+    "sounds": [
+      "dungeonstakeover:entity/corrupted_cauldron/attack/attack_1",
+      "dungeonstakeover:entity/corrupted_cauldron/attack/attack_2",
+      "dungeonstakeover:entity/corrupted_cauldron/attack/attack_3",
+      "dungeonstakeover:entity/corrupted_cauldron/attack/attack_4"
+    ],
+    "subtitle": "subtitles.entity.corrupted_cauldron.attack"
+  },
+  "corrupted_cauldron_death": {
+    "sounds": [
+      "dungeonstakeover:entity/corrupted_cauldron/death/cauldron_death_1"
+    ],
+    "subtitle": "subtitles.entity.corrupted_cauldron.death"
+  },
+  "corrupted_cauldron_fire_blast": {
+    "sounds": [
+      "dungeonstakeover:entity/corrupted_cauldron/fire_blast/fire_blast_1",
+      "dungeonstakeover:entity/corrupted_cauldron/fire_blast/fire_blast_2"
+    ],
+    "subtitle": "subtitles.entity.corrupted_cauldron.fire_blast"
+  },
+  "corrupted_cauldron_fire_charge": {
+    "sounds": [
+      "dungeonstakeover:entity/corrupted_cauldron/fire_blast/fire_blast_charge_1"
+    ],
+    "subtitle": "subtitles.entity.corrupted_cauldron.fire_charge"
+  },
+  "corrupted_cauldron_hurt": {
+    "sounds": [
+      "dungeonstakeover:entity/corrupted_cauldron/hurt/hurt_1",
+      "dungeonstakeover:entity/corrupted_cauldron/hurt/hurt_2",
+      "dungeonstakeover:entity/corrupted_cauldron/hurt/hurt_3",
+      "dungeonstakeover:entity/corrupted_cauldron/hurt/hurt_4"
+    ],
+    "subtitle": "subtitles.entity.corrupted_cauldron.hurt"
+  },
+  "corrupted_cauldron_idle": {
+    "sounds": [
+      "dungeonstakeover:entity/corrupted_cauldron/idle/idle_1",
+      "dungeonstakeover:entity/corrupted_cauldron/idle/idle_2",
+      "dungeonstakeover:entity/corrupted_cauldron/idle/idle_3",
+      "dungeonstakeover:entity/corrupted_cauldron/idle/idle_4"
+    ],
+    "subtitle": "subtitles.entity.corrupted_cauldron.idle"
+  },
+  "corrupted_cauldron_music_end": {
+    "sounds": [
+      "dungeonstakeover:entity/corrupted_cauldron/music/cauldron_theme_end"
+    ]
+  },
+  "corrupted_cauldron_music_loop": {
+    "sounds": [
+      "dungeonstakeover:entity/corrupted_cauldron/music/cauldron_theme_loop"
+    ]
+  },
+  "corrupted_cauldron_music_start": {
+    "sounds": [
+      "dungeonstakeover:entity/corrupted_cauldron/music/cauldron_theme_start"
+    ]
+  },
+  "corrupted_cauldron_spin_attack": {
+    "sounds": [
+      "dungeonstakeover:entity/corrupted_cauldron/spin_attack/spin_attack_1",
+      "dungeonstakeover:entity/corrupted_cauldron/spin_attack/spin_attack_2",
+      "dungeonstakeover:entity/corrupted_cauldron/spin_attack/spin_attack_3"
+    ],
+    "subtitle": "subtitles.entity.corrupted_cauldron.spin_attack"
+  },
+  "deathcap_mushroom_use": {
+    "sounds": [
+      "dungeonstakeover:artifacts/deathcap_shroom_eat"
+    ],
+    "subtitle": "subtitles.item.deathcap_mushroom.use"
+  },
+  "mob_orb_appear": {
+    "sounds": [
+      "dungeonstakeover:misc/mob_appear"
+    ]
+  },
+  "mushroomized": {
+    "sounds": [
+      "dungeonstakeover:mob_effect/mushroomized"
+    ],
+    "subtitle": "subtitles.mob_effect.mushroomized"
+  },
+  "soggy_swamp_music": {
+    "sounds": [
+      "dungeonstakeover:biome/soggy_swamp_theme"
+    ]
+  },
+  "soul_harvester_explosion": {
+    "sounds": [
+      "dungeonstakeover:artifacts/soul_harvester_explosion"
+    ],
+    "subtitle": "subtitles.item.soul_harvester.explode"
+  },
+  "soul_harvester_voice": {
+    "sounds": [
+      "dungeonstakeover:artifacts/soul_harvester_voice"
+    ],
+    "subtitle": "subtitles.item.soul_harvester.voice"
+  },
+  "soul_healer_use": {
+    "sounds": [
+      "dungeonstakeover:artifacts/soul_healer_use"
+    ],
+    "subtitle": "subtitles.item.soul_healer.use"
+  }
+}

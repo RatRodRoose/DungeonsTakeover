@@ -1,0 +1,56 @@
+{
+  "type": "dungeonstakeover:random_key_selector_feature",
+  "config": {
+    "default": "dungeonstakeover:swamp_ruins_1",
+    "features": [
+      {
+        "chance": 0.083,
+        "feature": "dungeonstakeover:swamp_ruins_1"
+      },
+      {
+        "chance": 0.083,
+        "feature": "dungeonstakeover:swamp_ruins_2"
+      },
+      {
+        "chance": 0.083,
+        "feature": "dungeonstakeover:swamp_ruins_3"
+      },
+      {
+        "chance": 0.083,
+        "feature": "dungeonstakeover:swamp_ruins_4"
+      },
+      {
+        "chance": 0.083,
+        "feature": "dungeonstakeover:swamp_ruins_5"
+      },
+      {
+        "chance": 0.083,
+        "feature": "dungeonstakeover:swamp_ruins_6"
+      },
+      {
+        "chance": 0.083,
+        "feature": "dungeonstakeover:swamp_ruins_7"
+      },
+      {
+        "chance": 0.083,
+        "feature": "dungeonstakeover:swamp_ruins_8"
+      },
+      {
+        "chance": 0.083,
+        "feature": "dungeonstakeover:swamp_ruins_9"
+      },
+      {
+        "chance": 0.083,
+        "feature": "dungeonstakeover:swamp_ruins_10"
+      },
+      {
+        "chance": 0.083,
+        "feature": "dungeonstakeover:swamp_ruins_11"
+      },
+      {
+        "chance": 0.083,
+        "feature": "dungeonstakeover:swamp_ruins_12"
+      }
+    ]
+  }
+}

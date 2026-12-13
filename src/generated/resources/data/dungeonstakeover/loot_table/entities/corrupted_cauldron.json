@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "functions": [
+            {
+              "add": false,
+              "count": 1.0,
+              "function": "minecraft:set_count"
+            }
+          ],
+          "name": "dungeonstakeover:cauldron_helmet"
+        }
+      ],
+      "rolls": 1.0
+    },
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "dungeonstakeover:deathcap_mushroom"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dungeonstakeover:scatter_crossbow"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dungeonstakeover:soul_harvester"
+        },
+        {
+          "type": "minecraft:item",
+          "name": "dungeonstakeover:soul_healer"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "dungeonstakeover:entities/corrupted_cauldron"
+}
