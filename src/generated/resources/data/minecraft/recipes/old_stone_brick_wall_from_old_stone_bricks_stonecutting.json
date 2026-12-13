@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "dungeonstakeover:old_stone_bricks"
+  },
+  "result": "dungeonstakeover:old_stone_brick_wall"
+}

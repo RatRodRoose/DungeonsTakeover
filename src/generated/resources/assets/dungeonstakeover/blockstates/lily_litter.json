@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "half=lower,waterlogged=false": {
+      "model": "dungeonstakeover:block/lily_litter_bottom"
+    },
+    "half=lower,waterlogged=true": {
+      "model": "dungeonstakeover:block/lily_litter_bottom"
+    },
+    "half=upper,waterlogged=false": {
+      "model": "dungeonstakeover:block/lily_litter_top"
+    },
+    "half=upper,waterlogged=true": {
+      "model": "dungeonstakeover:block/lily_litter_top"
+    }
+  }
+}

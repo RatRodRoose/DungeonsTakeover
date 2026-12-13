@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "waterlogged=false": {
+      "model": "dungeonstakeover:block/temple_brazier"
+    },
+    "waterlogged=true": {
+      "model": "dungeonstakeover:block/temple_brazier"
+    }
+  }
+}

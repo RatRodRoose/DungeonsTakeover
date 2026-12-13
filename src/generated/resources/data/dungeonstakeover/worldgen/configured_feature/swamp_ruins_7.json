@@ -1,0 +1,7 @@
+{
+  "type": "dungeonstakeover:nbt_feature",
+  "config": {
+    "ground_level": 0,
+    "location": "dungeonstakeover:nbt_features/swamp_ruins/swamp_ruins_7"
+  }
+}

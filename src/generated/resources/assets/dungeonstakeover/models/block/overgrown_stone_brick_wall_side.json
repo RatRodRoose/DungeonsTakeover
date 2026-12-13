@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_wall_side",
+  "textures": {
+    "wall": "dungeonstakeover:block/overgrown_stone_bricks"
+  }
+}

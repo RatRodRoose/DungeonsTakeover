@@ -1,0 +1,220 @@
+plugins {
+    id("eclipse")
+    id("idea")
+    id("maven-publish")
+    id("net.minecraftforge.gradle") version("${forgegradle_plugin_version}")
+    id("org.parchmentmc.librarian.forgegradle") version("${librarian_plugin_version}")
+    id("org.spongepowered.mixin") version("${mixin_plugin_version}")
+    id("me.modmuss50.mod-publish-plugin") version("${publisher_plugin_version}")
+}
+
+base {
+    archivesName = mod_id
+    version = mod_version
+    group = mod_group_id
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+    withSourcesJar()
+    withJavadocJar()
+}
+
+mixin {
+    add(sourceSets.main, "${mod_id}.refmap.json")
+
+    config("${mod_id}.mixins.json")
+
+    debug.export = true
+}
+
+minecraft {
+    mappings channel: mapping_channel, version: mapping_version
+
+    copyIdeResources = true
+
+    if (file('src/main/resources/META-INF/accesstransformer.cfg').exists()) {
+        accessTransformer = file('src/main/resources/META-INF/accesstransformer.cfg')
+    }
+
+    runs {
+        configureEach {
+            workingDirectory project.file("run/run-${it.name}")
+            ideaModule "${rootProject.name}.${project.name}.main"
+
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'debug'
+
+            property "mixin.env.remapRefMap", "true"
+            property "mixin.env.refMapRemappingFile", "${projectDir}/build/createSrgToMcp/output.srg"
+
+            jvmArgs "-Xms12G",
+                    "-Xmx16G",
+                    "-XX:+UseG1GC",
+                    "-XX:+UnlockExperimentalVMOptions",
+                    "-XX:MaxGCPauseMillis=100",
+                    "-XX:TargetSurvivorRatio=90",
+                    "-XX:G1NewSizePercent=35",
+                    "-XX:G1MaxNewSizePercent=60",
+                    "-XX:G1MixedGCLiveThresholdPercent=50",
+                    "-XX:+AlwaysPreTouch",
+                    "-Dterminal.ansi=true",
+                    "-Dmixin.debug.export=true"
+
+            mods {
+                "${mod_id}" {
+                    source sourceSets.main
+                }
+            }
+        }
+
+        client {
+            property 'forge.enabledGameTestNamespaces', mod_id
+        }
+
+        server {
+            property 'forge.enabledGameTestNamespaces', mod_id
+        }
+
+        gameTestServer {
+            property 'forge.enabledGameTestNamespaces', mod_id
+        }
+
+        data {
+            workingDirectory project.file('run-data')
+            args '--mod', mod_id, '--all', '--output', file('src/generated/resources/'), '--existing', file('src/main/resources/')
+        }
+    }
+}
+
+sourceSets.main.resources { srcDir 'src/generated/resources' }
+
+repositories {
+    maven {
+        name = "ModMaven"
+        url = "https://modmaven.dev"
+    }
+
+    maven {
+        name = "CurseMaven"
+        url = "https://www.cursemaven.com"
+    }
+
+    maven {
+        name = "Modrinth"
+        url = "https://api.modrinth.com/maven"
+    }
+
+    maven {
+        name = "Jared's maven"
+        url = "https://maven.blamejared.com/"
+    }
+
+    maven {
+        name = "KosmX Maven"
+        url = "https://maven.kosmx.dev/"
+    }
+}
+
+jarJar.enable()
+
+dependencies {
+    // Base
+    minecraft("net.minecraftforge:forge:${minecraft_version}-${forge_version}")
+    annotationProcessor("org.spongepowered:mixin:${mixin_version}:processor")
+
+    compileOnly(annotationProcessor("io.github.llamalad7:mixinextras-common:${mixinextras_version}"))
+    implementation(jarJar("io.github.llamalad7:mixinextras-forge:${mixinextras_version}")) {
+        jarJar.ranged(it, "[${mixinextras_version},)")
+    }
+
+
+    implementation fg.deobf("curse.maven:aaa-particles-979809:9239318")
+
+    jarJar("curse.maven:aaa-particles-979809:9239318") {
+        jarJar.ranged(it, "[2.3.4,)")
+    }
+
+    implementation fg.deobf("maven.modrinth:neobackports:${neobackports_version}")
+
+    // Dependencies (Optional)
+    compileOnly(fg.deobf("curse.maven:jei-238222:7391695"))
+    runtimeOnly(fg.deobf("curse.maven:jei-238222:7391695"))
+    compileOnly(fg.deobf("curse.maven:jade-324717:8479276"))
+    runtimeOnly(fg.deobf("curse.maven:jade-324717:8479276"))
+    compileOnly(fg.deobf("curse.maven:configured-457570:5180900"))
+    runtimeOnly(fg.deobf("curse.maven:configured-457570:5180900"))
+
+}
+
+tasks.named('processResources', ProcessResources).configure {
+    def props = new Properties()
+
+    file('gradle.properties').withInputStream { props.load(it) }
+
+    // Filter out any non-String values and system properties
+    def replaceProperties = [:]
+
+    props.each { key, value ->
+        if (value instanceof String) {
+            replaceProperties.put(key, value)
+        }
+    }
+
+    inputs.properties(replaceProperties)
+    filesMatching(['META-INF/mods.toml', 'pack.mcmeta', '*.mixins.json']) {
+        expand replaceProperties + [project: project]
+    }
+}
+
+tasks.named('jar', Jar).configure {
+    manifest {
+        attributes([
+                'Specification-Title'     : mod_id,
+                'Specification-Vendor'    : mod_authors,
+                'Specification-Version'   : mod_version,
+                'Implementation-Title'    : mod_id,
+                'Implementation-Version'  : mod_version,
+                'Implementation-Vendor'   : mod_authors,
+                'Implementation-Timestamp': new Date().format("yyyy-MM-dd'T'HH:mm:ssZ"),
+                'MixinConfigs'            : "${mod_id}.mixins.json"
+        ])
+    }
+
+    finalizedBy 'reobfJar'
+}
+
+processResources {
+    exclude '**/.cache/'
+
+    duplicatesStrategy(DuplicatesStrategy.EXCLUDE)
+
+    from sourceSets.main.resources
+    from file('src/generated/resources/')
+}
+
+tasks.withType(GenerateModuleMetadata).configureEach {
+    enabled = false
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+publishing {
+    publications {
+        register('mavenJava', MavenPublication) {
+            group = mod_group_id
+            artifactId = base.archivesName.get()
+            version = mod_version
+
+            from components.java
+            jarJar.component(it)
+        }
+    }
+
+    repositories {
+
+    }
+}

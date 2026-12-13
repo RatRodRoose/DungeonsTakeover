@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "dungeonstakeover:decayed_stone_bricks"
+  },
+  "result": "dungeonstakeover:decayed_stone_brick_slab"
+}

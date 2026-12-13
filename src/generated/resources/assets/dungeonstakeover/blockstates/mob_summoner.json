@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "dungeonstakeover:block/mob_summoner"
+    },
+    "facing=north": {
+      "model": "dungeonstakeover:block/mob_summoner"
+    },
+    "facing=south": {
+      "model": "dungeonstakeover:block/mob_summoner"
+    },
+    "facing=west": {
+      "model": "dungeonstakeover:block/mob_summoner"
+    }
+  }
+}

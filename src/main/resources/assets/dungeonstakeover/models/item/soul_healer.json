@@ -1,0 +1,112 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"texture_size": [64, 64],
+	"textures": {
+		"0": "dungeonstakeover:item/soul_healer",
+		"particle": "dungeonstakeover:item/soul_healer"
+	},
+	"elements": [
+		{
+			"from": [-1, -4, 7],
+			"to": [17, 14, 9],
+			"rotation": {"angle": 45, "axis": "z", "origin": [8, 5, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 4.5, 4.5], "texture": "#0"},
+				"east": {"uv": [4.5, 6.5, 5, 11], "texture": "#0"},
+				"south": {"uv": [4.5, 0, 0, 4.5], "texture": "#0"},
+				"west": {"uv": [5, 6.5, 5.5, 11], "texture": "#0"},
+				"up": {"uv": [5.5, 6.5, 10, 7], "texture": "#0"},
+				"down": {"uv": [6.75, 0, 11.25, 0.5], "texture": "#0"}
+			}
+		},
+		{
+			"from": [3.5, -2, 6],
+			"to": [12.5, 11, 7],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7.5, 3, 5]},
+			"faces": {
+				"north": {"uv": [4.5, 0, 6.75, 3.25], "texture": "#0"},
+				"east": {"uv": [7.5, 7, 7.75, 10.25], "texture": "#0"},
+				"south": {"uv": [4.5, 3.25, 6.75, 6.5], "texture": "#0"},
+				"west": {"uv": [7.75, 0.5, 8, 3.75], "texture": "#0"},
+				"up": {"uv": [7.75, 3.75, 10, 4], "texture": "#0"},
+				"down": {"uv": [7.75, 4, 10, 4.25], "texture": "#0"}
+			}
+		},
+		{
+			"from": [6, 15, 8],
+			"to": [10, 21, 8],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 17, 7]},
+			"faces": {
+				"north": {"uv": [6.75, 3.5, 7.75, 5], "texture": "#0"},
+				"east": {"uv": [0, 0, 0, 1.5], "texture": "#0"},
+				"south": {"uv": [7.75, 3.5, 6.75, 5], "texture": "#0"},
+				"west": {"uv": [0, 0, 0, 1.5], "texture": "#0"},
+				"up": {"uv": [0, 0, 1, 0], "texture": "#0"},
+				"down": {"uv": [0, 0, 1, 0], "texture": "#0"}
+			}
+		},
+		{
+			"from": [4, 23, 8],
+			"to": [8, 29, 8],
+			"rotation": {"angle": 22.5, "axis": "z", "origin": [6, 26, 8]},
+			"faces": {
+				"north": {"uv": [6.75, 3.5, 7.75, 5], "texture": "#0"},
+				"east": {"uv": [0, 0, 0, 1.5], "texture": "#0"},
+				"south": {"uv": [7.75, 3.5, 6.75, 5], "texture": "#0"},
+				"west": {"uv": [0, 0, 0, 1.5], "texture": "#0"},
+				"up": {"uv": [0, 0, 1, 0], "texture": "#0"},
+				"down": {"uv": [0, 0, 1, 0], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7, 19, 6],
+			"to": [7, 25, 10],
+			"rotation": {"angle": 22.5, "axis": "z", "origin": [7, 22, 8]},
+			"faces": {
+				"north": {"uv": [0, 0, 0, 1.5], "texture": "#0"},
+				"east": {"uv": [7.75, 3.5, 6.75, 5], "texture": "#0"},
+				"south": {"uv": [0, 0, 0, 1.5], "texture": "#0"},
+				"west": {"uv": [6.75, 3.5, 7.75, 5], "texture": "#0"},
+				"up": {"uv": [0, 0, 0, 1], "texture": "#0"},
+				"down": {"uv": [0, 0, 0, 1], "texture": "#0"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [75, 45, 0],
+			"translation": [0, 2.5, 0],
+			"scale": [0.375, 0.375, 0.375]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [75, 45, 0],
+			"translation": [0, 2.5, 0],
+			"scale": [0.375, 0.375, 0.375]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, 90, 25],
+			"translation": [1.13, 3.2, 1.13],
+			"scale": [0.35, 0.35, 0.35]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, 90, 25],
+			"translation": [1.13, 3.2, 1.13],
+			"scale": [0.35, 0.35, 0.35]
+		},
+		"ground": {
+			"translation": [0, 3, 0],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"gui": {
+			"rotation": [170.32, 24.8, -157.83],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"fixed": {
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"on_shelf": {
+			"rotation": [0, -180, 0]
+		}
+	}
+}

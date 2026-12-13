@@ -1,0 +1,33 @@
+{
+  "name": "dungeonstakeover:soggy_swamp/ruins/sunken_platform/ends",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "dungeonstakeover:soggy_swamp/ruins/sunken_platform/platform_end",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "dungeonstakeover:soggy_swamp/ruins/sunken_platform/platform_end_flat",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "dungeonstakeover:soggy_swamp/ruins/sunken_platform/platform_bridge_end",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

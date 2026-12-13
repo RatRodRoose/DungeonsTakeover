@@ -1,0 +1,31 @@
+{
+  "criteria": {
+    "joined_world": {
+      "conditions": {},
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "dungeonstakeover:textures/block/old_stone_bricks.png",
+    "description": {
+      "translate": "advancements.dungeonstakeover.weapons_and_artifacts.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "dungeonstakeover:soul_knife",
+      "nbt": "{Damage:0}"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.dungeonstakeover.weapons_and_artifacts.title"
+    }
+  },
+  "requirements": [
+    [
+      "joined_world"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

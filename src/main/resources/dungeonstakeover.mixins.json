@@ -1,0 +1,33 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.ratrod.dungeonstakeover.mixin",
+  "refmap": "${mod_id}.refmap.json",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "EntityMixin",
+    "LivingEntityMixin",
+    "MobMixin",
+    "AbstractContainerMenuMixin",
+    "InventoryMenuMixin",
+    "ParticleEmitterInfoMixin",
+    "AbstractHurtingProjectileMixin",
+    "MultiNoiseBiomeSourceMixin",
+    "BiomeSourceMixin",
+    "NoiseBasedChunkGeneratorMixin"
+  ],
+  "client": [
+    "client.ParticleEmitterInfoClientMixin",
+    "client.MusicManagerMixin",
+    "InventoryScreenMixin",
+    "CreativeModeInventoryScreenMixin",
+    "client.EntityPickMixin",
+    "client.ClientLevelMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

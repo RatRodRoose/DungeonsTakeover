@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "half=lower,waterlogged=false": {
+      "model": "dungeonstakeover:block/reed_planes_bottom"
+    },
+    "half=lower,waterlogged=true": {
+      "model": "dungeonstakeover:block/reed_planes_bottom"
+    },
+    "half=upper,waterlogged=false": {
+      "model": "dungeonstakeover:block/reed_planes_top"
+    },
+    "half=upper,waterlogged=true": {
+      "model": "dungeonstakeover:block/reed_planes_top"
+    }
+  }
+}

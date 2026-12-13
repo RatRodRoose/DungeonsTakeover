@@ -1,0 +1,6 @@
+{
+    "parent": "dungeonstakeover:item/scatter_crossbow",
+    "textures": {
+        "layer0": "dungeonstakeover:item/scatter_crossbow_pulling_0"
+    }
+}
